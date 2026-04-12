@@ -1,0 +1,13 @@
+# macOS and editors
+.DS_Store
+.AppleDouble
+.LSOverride
+.Spotlight-V100/
+.Trashes/
+._*
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
